@@ -1,0 +1,19 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="vendor-risk-assessment-scorer"
+version="1.0.0"
+description="Score vendor security questionnaires by domain"
+readme="README.md"
+license={text="MIT"}
+authors=[{name="Sajid Hussain Raza", email="info@cyberlegends.org"}]
+requires-python=">=3.9"
+keywords=["vendor-risk", "third-party-risk", "grc", "supplier-security", "questionnaire", "python"]
+
+[project.scripts]
+vendor-risk-assessment-scorer="vendor_risk_assessment_scorer.cli:main"
+
+[tool.setuptools.packages.find]
+where=["src"]
